@@ -1,0 +1,8 @@
+path: ../dataset #dataset klasorune girer
+train: images/train #eğitim verileri
+val: images/val #validasyon verileri -> modelin eğitimi sırasında doğruluğunu kontrol etmek için kullanılır
+test: images/test #test verileri
+
+nc: 1
+names:
+  - defect
